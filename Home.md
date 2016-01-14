@@ -13,7 +13,7 @@ How to manage the advisors? We have several and they have varying profiles. Mayb
 
 ### Meetings with advisors & volunteers. Topics for meetings, suggestions
 Independently or separately?
-1. Upload flow for Wikimaps Warper
+* Upload flow for Wikimaps Warper
 * How Wikimaps Warper fits in the GLAM workflow
 * OSM mapping and historical data - OpenHistoricaMap
 * What would be needed to enable (historical) maps on Wiki-edia
@@ -31,7 +31,7 @@ Independently or separately?
 ## Issues and milestones for the project
 
 ## Blog posts in wikimaps.wikimedia.fi
-1. Welcome blog post / Susanna / January
+* Welcome blog post / Susanna / January
 * Technical blog post / Tim / February
 * Upload blog post / Ari / March
 * Hooks blog post / Albin / April
